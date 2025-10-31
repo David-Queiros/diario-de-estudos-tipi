@@ -1,0 +1,2 @@
+"Anota‡äes da Aula 2 _ Comandos b sicos do Git" 
+"Exercïco 1: Fazer um programa com estrtura de repeti‡Æo" 
